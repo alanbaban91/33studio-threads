@@ -6,7 +6,7 @@
   QUEUE=photos-queue.json python3 ig.py   # needs IG_TOKEN; skips quietly if it isn't set
 """
 import json, os, sys, time, urllib.request, urllib.parse, urllib.error
-from post import load, parts, wait_public, QUEUE
+from post import load, save, parts, wait_public, QUEUE
 
 API = "https://graph.instagram.com"
 
@@ -25,12 +25,12 @@ def api(method, path, params):
 
 def wait_ready(cid, token):
     for _ in range(36):
+        time.sleep(5)
         st = api("GET", cid, {"fields": "status_code", "access_token": token}).get("status_code")
         if st == "FINISHED":
             return
         if st in ("ERROR", "EXPIRED"):
             sys.exit(f"Instagram container {cid} failed with status {st}")
-        time.sleep(5)
     sys.exit(f"Instagram container {cid} not ready in time")
 
 
@@ -42,6 +42,9 @@ def main():
     queue, names = load(QUEUE, []), load("media/next.json", [])
     if not queue or not names:
         print("Nothing with images to post; skipping Instagram.")
+        return
+    if queue[0].get("ig_id"):
+        print(f"Already on Instagram (id {queue[0]['ig_id']}); skipping.")
         return
     caption = parts(queue[0])[0]
     repo = os.environ.get("GITHUB_REPOSITORY") or sys.exit("GITHUB_REPOSITORY is not set.")
@@ -62,6 +65,8 @@ def main():
                                         "caption": caption, "access_token": token})["id"]
     wait_ready(cid, token)
     pub = api("POST", "me/media_publish", {"creation_id": cid, "access_token": token})
+    queue[0]["ig_id"] = pub.get("id")    # so a Threads failure + rerun doesn't post twice here
+    save(QUEUE, queue)
     print(f"Published to Instagram (id {pub.get('id')}).")
 
 

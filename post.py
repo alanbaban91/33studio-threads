@@ -312,12 +312,12 @@ def wait_public(url):
 
 def wait_ready(cid, token):
     for _ in range(36):
+        time.sleep(5)                      # a brand-new container can 404 for a few seconds
         res = api("GET", cid, {"fields": "status,error_message", "access_token": token})
         if res.get("status") == "FINISHED":
             return
         if res.get("status") in ("ERROR", "EXPIRED"):
             sys.exit(f"Container {cid} failed: {res}")
-        time.sleep(5)
     sys.exit(f"Container {cid} not ready in time")
 
 

@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-04T08:09:38+00:00",
+ "updated": "2026-12-04T21:12:39+00:00",
  "errors": [],
  "threads": [
+  {
+   "id": "18203215942376500",
+   "at": "2026-12-04T17:00:45+0000",
+   "text": "Social media eating your week? Most businesses don't need more posts. They need a system: a look, a voice, a few repeatable formats, and a calendar.\n\nWe build content systems that save time. 33studio.org",
+   "link": "https://www.threads.com/@33studio.iq/post/DgiMQtAlPpW",
+   "views": 7,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "id": "18100415120481433",
+   "at": "2026-12-04T08:26:56+0000",
+   "text": "Nobody walks into a shop because the logo was nice.\n\nThey come in because they remember you, and they come back because you felt like you meant it. A logo helps with the remembering. The rest is how you speak, how you behave, and what you'd never do. That's the bigger job.",
+   "link": "https://www.threads.com/@33studio.iq/post/DghRdR9m-tA",
+   "views": 8,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18380642023246206",
    "at": "2026-12-04T06:00:44+0000",
@@ -19,7 +43,7 @@
    "at": "2026-12-03T17:00:43+0000",
    "text": "Most rebrands fail before the designer starts, when the owner says “we'll know it when we see it.” You won't. Write down what it needs to do first.",
    "link": "https://www.threads.com/@33studio.iq/post/DgfndrkFE98",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -307,7 +331,7 @@
    "at": "2026-11-23T06:00:34+0000",
    "text": "Studio note: the best idea this week came from the person who usually stays quiet in meetings. We now go round the table before anyone senior speaks.",
    "link": "https://www.threads.com/@33studio.iq/post/DgEr-Txlf_T",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -457,33 +481,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18135229384702668",
-   "at": "2026-11-17T17:00:41+0000",
-   "text": "Ask anyone who's tried: Kurdish text set right-aligned in software built for English breaks in odd ways. Punctuation jumps to the wrong end. Numbers flip. We test every layout in the real script, not in placeholder text.",
-   "link": "https://www.threads.com/@33studio.iq/post/Df2avQlGDsM",
-   "views": 0,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "id": "17881260741633175",
-   "at": "2026-11-17T10:28:04+0000",
-   "text": "Most people stop reading right about here.\nYou didn’t. That was the test.\n\n“Still here?” is a self-initiated campaign about brain rot. Every sentence in it breaks where a notification would, the way a thought does when your phone lights up.\n\nPoster, billboard, feed, story. Swipe through them. Slowly, if you can.\n\nYour attention is still yours. Keep it.\n33 Studio",
-   "link": "https://www.threads.com/@33studio.iq/post/Df1t0qzj4oH",
-   "views": 49,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "instagram": [
+  {
+   "id": "18103599320100308",
+   "at": "2026-12-04T08:26:44+0000",
+   "text": "Nobody walks into a shop because the logo was nice.\n\nThey come in because they remember you, and they come back because you felt like you meant it. A logo helps with the remembering. The rest is how you speak, how you behave, and what you'd never do. That's the bigger job.",
+   "link": "https://www.instagram.com/p/DghRbr4m4XK/",
+   "likes": 3,
+   "replies": 0,
+   "views": 59,
+   "reach": 30,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18083565104741272",
    "at": "2026-11-29T21:30:38+0000",
@@ -951,18 +963,6 @@
    "reach": 331,
    "saved": 2,
    "shares": 3
-  },
-  {
-   "id": "18061757420033626",
-   "at": "2025-04-25T17:15:07+0000",
-   "text": "From your first visual to your boldest campaign\nWe align your brand with what matters most:\n\nClarity. Consistency. Confidence\n\nMake it bold\nMake it sharp\nMake it move\nMake it unforgettable\n\nThis is where brands shift from noise to impact\n\n#33Studio #CreativeDirection #MotionDesign #BrandIdentity #DesignThatMoves #theshift",
-   "link": "https://www.instagram.com/reel/DI4JkEhik1R/",
-   "likes": 10,
-   "replies": 0,
-   "views": 647,
-   "reach": 470,
-   "saved": 0,
-   "shares": 2
   }
  ]
 }

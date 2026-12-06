@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write    # to start the image post below
 
 concurrency:
   group: threads-33studio
@@ -43,3 +44,13 @@ jobs:
           git add -A queue.json posted.json media
           git diff --cached --quiet || git commit -m "Posted to Threads"
           git pull --rebase && git push
+
+      # GitHub's own schedule ran image posts up to a day late, so the reliable 20:00 run starts them.
+      - name: Start the image post (Sun, Tue, Thu evenings)
+        if: always()
+        run: |
+          if [ "$(date -u +%H)" -ge 12 ] && [[ "$(date -u +%u)" =~ ^(7|2|4)$ ]]; then
+            gh workflow run post-photos.yml --ref main -R "$GITHUB_REPOSITORY"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

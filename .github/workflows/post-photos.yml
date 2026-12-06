@@ -1,8 +1,7 @@
 name: Post photos to Instagram + Threads (33Studio)
 
 on:
-  schedule:
-    - cron: "0 14 * * 0,2,4"   # Sun, Tue, Thu at 17:00 Sulaymaniyah time (UTC+3)
+  # Started by post.yml's 20:00 run on Sun, Tue and Thu (GitHub's schedule ran up to a day late).
   workflow_dispatch: {}   # lets you trigger a post manually
 
 permissions:
